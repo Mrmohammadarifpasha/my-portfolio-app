@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "role": "Project Manager, XYZ Solutions",
+    "message": "Arif consistently delivered high-quality work on time and exceeded expectations.",
+    "image": "assets/testimonial1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "role": "Software Engineer, ABC Tech",
+    "message": "It was a pleasure collaborating with Arif. His DevOps expertise streamlined our deployment process.",
+    "image": "assets/testimonial2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Michael Brown",
+    "role": "Client, Freelance Project",
+    "message": "Professional, reliable, and knowledgeable. Highly recommend Arif for any DevOps work.",
+    "image": "assets/testimonial3.jpg"
+  }
+]
+

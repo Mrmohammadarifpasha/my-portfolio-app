@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "CI/CD Pipeline Setup",
+    "description": "Design and implement automated CI/CD pipelines using Jenkins, GitHub Actions, or GitLab CI.",
+    "icon": "assets/icons/ci-cd.svg"
+  },
+  {
+    "id": 2,
+    "title": "Docker & Kubernetes",
+    "description": "Containerize applications and manage container orchestration for scalable deployments.",
+    "icon": "assets/icons/docker-k8s.svg"
+  },
+  {
+    "id": 3,
+    "title": "Cloud Infrastructure",
+    "description": "Provision and manage cloud infrastructure on AWS, Azure, or GCP using Terraform or CloudFormation.",
+    "icon": "assets/icons/cloud.svg"
+  },
+  {
+    "id": 4,
+    "title": "Monitoring & Logging",
+    "description": "Implement monitoring and logging solutions using Prometheus, Grafana, ELK Stack, or Nagios.",
+    "icon": "assets/icons/monitoring.svg"
+  },
+  {
+    "id": 5,
+    "title": "Automation & Scripting",
+    "description": "Automate repetitive tasks and deployments using Bash, Python, or Ansible scripts.",
+    "icon": "assets/icons/automation.svg"
+  }
+]

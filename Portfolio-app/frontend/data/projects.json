@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Personal Portfolio Website",
+    "description": "A responsive portfolio website built with HTML, CSS, and JavaScript. Showcases my skills, projects, and contact details.",
+    "image": "assets/images/projects/portfolio.jpg",
+    "github": "https://github.com/username/portfolio",
+    "demo": "https://username.github.io/portfolio/"
+  },
+  {
+    "title": "E-Commerce Store",
+    "description": "An online shopping platform featuring product listings, shopping cart, and checkout integration.",
+    "image": "assets/images/projects/ecommerce.jpg",
+    "github": "https://github.com/username/ecommerce-app",
+    "demo": "https://myecommerce-demo.com/"
+  },
+  {
+    "title": "Weather App",
+    "description": "A web app that fetches real-time weather data from an API and displays forecasts by location.",
+    "image": "assets/images/projects/weather.jpg",
+    "github": "https://github.com/username/weather-app",
+    "demo": "https://username-weather.netlify.app/"
+  },
+  {
+    "title": "Chat Application",
+    "description": "A real-time chat app using Node.js, Express, and Socket.io with support for multiple rooms.",
+    "image": "assets/images/projects/chatapp.jpg",
+    "github": "https://github.com/username/chat-app",
+    "demo": "https://chatapp-demo.herokuapp.com/"
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "profile": {
+    "name": "Mohammad Arif Pasha",
+    "role": "DevOps Engineer",
+    "contact": {
+      "email": "arif@example.com",
+      "phone": "+91-9876543210",
+      "website": "www.arifportfolio.com",
+      "location": "Hyderabad, India"
+    },
+    "social": {
+      "github": "https://github.com/username",
+      "linkedin": "https://linkedin.com/in/username"
+    }
+  },
+  "education": [
+    {
+      "degree": "Master of Technology in Power Electronics",
+      "institution": "SR University",
+      "duration": "2021 – 2023",
+      "details": "Specialized in Power Electronics, VLSI, and Digital Electronics."
+    },
+    {
+      "degree": "Bachelor of Technology in Electrical Engineering",
+      "institution": "XYZ University",
+      "duration": "2017 – 2021",
+      "details": "Graduated with distinction, worked on automation and embedded systems projects."
+    }
+  ],
+  "experience": [
+    {
+      "title": "DevOps Engineer",
+      "duration": "2023 – Present",
+      "details": "Implemented CI/CD pipelines, automated deployments with Jenkins, Docker, and Kubernetes."
+    },
+    {
+      "title": "Trainee Engineer (Electrical Design)",
+      "duration": "2022 – 2023",
+      "details": "Worked on project execution, electrical designing, and commissioning at Hyderabad Institute of Electrical Engineering Pvt Ltd."
+    }
+  ],
+  "skills": [
+    "Linux",
+    "Jenkins",
+    "Docker",
+    "Kubernetes",
+    "AWS",
+    "Terraform",
+    "Ansible",
+    "Python",
+    "Bash"
+  ],
+  "achievements": [
+    "Completed AWS & DevOps specialization course.",
+    "Automated scalable web app deployment using Jenkins & AWS CodeDeploy.",
+    "Certified in Software Testing (Q-Spiders, 7 months training)."
+  ]
+}

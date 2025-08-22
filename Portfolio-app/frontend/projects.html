@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Mohammad Arif Pasha</title>
+
+  <!-- Global & Layout CSS -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/projects.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== Header / Navbar ===== -->
+  <header>
+  </header>
+
+  <!-- Projects Section -->
+  <main>
+    <section id="projects">
+      <h2>Projects Showcase</h2>
+      <p class="subtitle">Here are the projects that had done by me and my teams.</p>
+      <!-- JS will populate this -->
+      <div id="projects-container" class="projects-grid"></div>
+            <!-- projects will load dynamically here -->
+    </section>
+  </main>
+
+
+
+
+  <!-- ===== Project Modal Popup (Hidden by default) ===== -->
+  <div class="project-modal" id="projectModal">
+    <div class="modal-content">
+      <span class="close-btn" id="closeModal">&times;</span>
+      <h2 id="modalTitle">Project Title</h2>
+      <img id="modalImage" src="" alt="Project Screenshot">
+      <p id="modalDescription">Detailed project description will appear here...</p>
+      <a id="modalLink" href="#" target="_blank" class="btn primary">View on GitHub</a>
+    </div>
+  </div>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+  </footer>
+
+  <!-- ===== JS Scripts ===== -->
+  <script src="js/utils.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+        
